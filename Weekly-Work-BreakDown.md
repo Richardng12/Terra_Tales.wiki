@@ -37,3 +37,8 @@ Bryan
 
 - TO DO
 - Delegation of roles towards coding
+- We split up the roles by level. 
+ - Dalton and Allen working on city level together
+ - Richard and Brian on forest level
+ - Thomas and Hong on ocean level
+ - Clayton on Start and end screens, as well as achievements
