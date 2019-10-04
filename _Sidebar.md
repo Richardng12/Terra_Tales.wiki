@@ -8,6 +8,9 @@
     * [26-09-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-26-09-2019)
     * [27-09-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-27-09-2019)
     * [30-09-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-30-09-2019)
-    * [1-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-01-10-2019)
+    * [01-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-01-10-2019)
+    * [02-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-02-10-2019)
+    * [03-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-03-10-2019)
+    * [04-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-04-10-2019)
 
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown)
