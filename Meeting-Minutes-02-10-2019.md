@@ -2,3 +2,4 @@
 * Forest level sprite has been chosen
 * Building prefab has been started.
 * RNG aspects have been discussed.
+* Added some interactions for forest level
