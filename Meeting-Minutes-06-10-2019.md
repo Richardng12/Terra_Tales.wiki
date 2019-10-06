@@ -1,6 +1,6 @@
-Meeting Zone: Lvl 5 Engineering
-Attendees: Richard, Dalton, Thomas, Clayton, Bryan
-Time - 12pm - 11pm
+- Meeting Zone: Lvl 5 Engineering
+- Attendees: Richard, Dalton, Thomas, Clayton, Bryan, Hong
+- Time - 12pm - 11pm
 
 Activities Covered:
  - Coding 
