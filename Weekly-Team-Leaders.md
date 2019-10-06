@@ -3,3 +3,5 @@
 |1| Richard Ng | Dalton Lim  |
 |2| Hong Shi | Thomas Zhu  |
 |3| Bryan Ang  | Clayton Lan  |
+|4| Allen Wang  | Dalton Lim  |
+
