@@ -1,5 +1,5 @@
-|| Member  | UPI |
-|---| --- | --- |
+|| **jzhu267**| **zang515** | **clan311** | *dlim779* | **rng448** | *hshi952** | **awan968**|
+|---| --- | --- |--- |--- |--- |--- |--- |
 |[ZianYangAng](github,com/ZingYangAng)| **Bryan Ang** | zang515  |
 |[clyanide](https://github.com/clyanide)| Clayton Lan | clan311  |
 |[daltonlim](https://github.com/daltonlim)| Dalton Lim  | dlim779  |
