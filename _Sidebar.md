@@ -14,5 +14,7 @@
     * [02-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-02-10-2019)
     * [03-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-03-10-2019)
     * [04-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-04-10-2019)
+    * [06-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-06-10-2019)
+    * [07-10-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-07-10-2019)
 
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown)
