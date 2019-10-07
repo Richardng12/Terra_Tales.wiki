@@ -21,8 +21,8 @@
 |*Cutscenes*|||||100%|||
 |*Scoring System*||100%|
 |*Object spawner*||||||100%|
-|*Storyline Design*|10%|10%|10%|10%|10%|10%|10%|40%|
+|*Storyline Design*|10%|10%|10%|10%|10%|10%|40%|
 |*Asset Research*||10%||40%|40%|10%||
-|*GitHub Branch Management*||20%||70%|
-|*Github Wiki*||20%|||80%|
+|*GitHub Branch Management*||20%||80%|
+|*Github Wiki*|10%|10%|||80%|
 
