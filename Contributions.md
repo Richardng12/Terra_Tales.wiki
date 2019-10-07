@@ -1,4 +1,4 @@
-|Git Username|
+|Git Username| Member  | UPI |
 |---| --- | --- |
 |[ZianYangAng](github,com/ZingYangAng)| Bryan Ang | zang515  |
 |[clyanide](https://github.com/clyanide)| Clayton Lan | clan311  |
