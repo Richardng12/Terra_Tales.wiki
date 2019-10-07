@@ -1,3 +1,8 @@
+ - Attendees - Richard, Clayton, Dalton, Hong, Thomas, Bryan
+ - Meeting Times - 2-6
+ - Location - Level 5 Engineering
+
+
 TODAY
 
  - Set up everyone with their appropriate tasks to do on unity
