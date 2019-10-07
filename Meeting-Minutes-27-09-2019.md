@@ -1,3 +1,5 @@
+ - Attendees - Richard, Hong, Dalton, Clayton, Thomas, Allen
+- Meeting Zone : Leech
 TODAY - 11:30 - 6:30pm
 - Set up and went to meeting with Rashina, discussing our ideas
   - Monsters still possible as long as theme is on track
