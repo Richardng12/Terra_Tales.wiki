@@ -1,3 +1,9 @@
+ - Meeting Zone : Leech
+ - Attendees : Hong, Dalton, Richard, Bryan, Clayton, Allen
+ - Meeting Time : 12-6
+
+
+
 Discussed viability of options - topdown vs 2d sidescroller
 
 Discussed game level design in depth - what sort of puzzles/motive of the game
