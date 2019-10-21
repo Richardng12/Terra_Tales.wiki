@@ -2,6 +2,7 @@
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
 * [Prototype Team Reflection](https://github.com/Richardng12/Terra_Tales/wiki/Team-Reflection---Prototype-07-10-2019)
 * [Prototype Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Contributions)
+* [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
 * [Meeting Minutes](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes)
   * [16-09-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-16-09-2019)
   * [18-09-2019](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-18-09-2019)
