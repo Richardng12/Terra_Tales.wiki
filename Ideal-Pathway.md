@@ -35,9 +35,9 @@ Point Breakdown:
  - The time remaining (in seconds) * 50
 
 
-Highlights
+Highlights:
 
-Some highlights of the forest level are mentioned below:
+ - Some highlights of the forest level are mentioned below:
 
  - Sound/Music, the player should have their sound turned up to hear the level-specific music and sounds
  - Fire Sprite AI, the fire sprites stick within their respective platforms and respawn randomly
