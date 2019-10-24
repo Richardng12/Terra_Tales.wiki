@@ -10,7 +10,7 @@
   * Levels
      * City
      * Forest
-     * Ocean
+     * [Ocean](https://github.com/Richardng12/Terra_Tales/wiki/Ocean-level)
   * Design
      * Spawners
      * Scoring
