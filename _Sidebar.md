@@ -16,7 +16,7 @@
      * Scoring
      * Health
 * Admin
-  * [Git Etiquitte]
+  * [Git Etiquitte](https://github.com/Richardng12/Terra_Tales/wiki/Git-Etiquitte)
   * [Meeting Minutes](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-Final)
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown) 
   * [Weekly Team Leaders ](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Team-Leaders)
