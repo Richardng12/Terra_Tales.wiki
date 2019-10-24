@@ -28,11 +28,6 @@
 | **Feature swap/ any additional features / any comments:**_While the above are basic features, if for some reason a feature does not apply to your game, give us a__good reason__ why it doesn’t and add an__alternative feature__ to this list that will be marked instead. Use this space to list any other features you’ve implemented and any other comments you may have._  
   
   
- |                      |                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-
-  
-  
-
 
 **2. SERIOUS CONCEPT TABLE****  
 **Please refer to “Serious Concept Mapping Guide” on Canvas for instructions on how to best fill this table.
