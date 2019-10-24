@@ -12,7 +12,7 @@
      * Forest
      * [Ocean](https://github.com/Richardng12/Terra_Tales/wiki/Ocean-level)
   * Design
-     * Spawners
+     * [Spawners](https://github.com/Richardng12/Terra_Tales/wiki/Spawnable-Objects)
      * Scoring
      * Health
 * Admin
