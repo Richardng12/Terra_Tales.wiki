@@ -1,4 +1,4 @@
-* [Home](https://https://github.com/Richardng12/Terra_Tales/wiki)
+* [Home](https://github.com/Richardng12/Terra_Tales/wiki)
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
 * [Prototype Team Reflection](https://github.com/Richardng12/Terra_Tales/wiki/Team-Reflection---Prototype-07-10-2019)
 * [Prototype Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Contributions)
