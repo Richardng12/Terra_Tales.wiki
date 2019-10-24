@@ -1,9 +1,21 @@
 * [Home](https://github.com/Richardng12/Terra_Tales/wiki)
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
 * [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
-* [Prototype Team Reflection](https://github.com/Richardng12/Terra_Tales/wiki/Team-Reflection---Prototype-07-10-2019)
-* [Final Prototype Features Checklist](https://github.com/Richardng12/Terra_Tales/wiki/Final-Prototype-Features-Checklist)
+
 * Game Elements
+  * Characters
+     * Player
+     * NPC
+     * Enemies
+  * Levels
+     * City
+     * Forest
+     * Ocean
+  * Design
+     * Spawners
+     * Scoring
+     * Health
+
 
 
 * Admin
