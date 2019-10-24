@@ -1,5 +1,4 @@
 **SE306: Project 2 Final Features Checklist****  
-****How to use this sheet:**Fill in the**2 tables** below and submit as a PDF (one per team). Expand space in rows as needed.
 
 **1. FEATURES TABLE**   
 (\*Y=Yes, N=No, P=Partial)
