@@ -15,3 +15,7 @@ The feature folder contains branches which are branched out of premaster. This b
 
 The hotfix folder is used when a bug is discovered either on the feature branch or the premaster branch (note master shouldn't have any bugs). This branch should be branched of either feature or premaster and then be merged back into the respective branch.
 
+## pull requests
+
+Once a feature is completed a pull request is made to merge it into premaster or any of the other requested branches
+
