@@ -1,7 +1,7 @@
 * [Home](https://github.com/Richardng12/Terra_Tales/wiki)
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
 * [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
-
+* [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
 * Game Elements
   * Characters
      * Player
@@ -15,14 +15,10 @@
      * Spawners
      * Scoring
      * Health
-
-
-
 * Admin
+  * [Git Etiquitte]
   * [Meeting Minutes](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-Final)
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown) 
   * [Weekly Team Leaders ](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Team-Leaders)
   * [Individual Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Individual-Contributions)
   * [Prototype Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Contributions)
-
-* [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
