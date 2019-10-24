@@ -1,5 +1,7 @@
 **SE306: Project 2 Final Features Checklist****  
 
+This page contains the list of all the features we attempted, and also the relevant serious mapping associated with our game.
+
 **1. FEATURES TABLE**   
 (\*Y=Yes, N=No, P=Partial)
 
