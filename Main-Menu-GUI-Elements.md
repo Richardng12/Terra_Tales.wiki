@@ -1,3 +1,4 @@
+The main menu should show the world in which the protagonist is from. This means a planet that is almost completely destroyed due to the effects of climate change. Ideas such as heat, darkness, etc would be appropriate.
 # Colours
 * Buttons: Default White
 * Title: Default White
