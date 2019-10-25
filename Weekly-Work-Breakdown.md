@@ -102,3 +102,62 @@
 * Week 12
    * Parallax implementation
    * Github Wiki
+
+### Clayton Lan
+* Week 7
+  * Story concept development
+  * Design brainstorm
+  * Planning design
+  * UML diagram creation
+* Week 8
+  * Story and game refinement
+  * Unity research
+* Week 9
+  * Implemented Main Menu Screen
+  * Implemented End Screen
+  * Asset research
+  * Implemented Level Selection Screen
+* Week 10
+  * Prototype presentation
+  * Implemented 
+  * Implemented Scoring UI
+  * Implemented pause menu UI
+  * Implemented level completion UI
+* Week 11
+  * Implemented Achievement UI
+  * Refined overall UI
+  * Improved quality of life
+  * Debugging 
+  * Testing
+* Week 12
+  * Implemented dynamic credits
+  * Implemented Difficulty settings UI
+  * Debugging
+  * Testing
+
+### Bryan Ang
+* Week 7
+  * Story concept development
+  * Design brainstorm
+  * Planning design
+  * UML diagram creation
+* Week 8
+  * Story and game refinement
+  * Unity research
+* Week 9
+  * Implement forest seedlings
+  * Asset research
+  * Initial Forest Level
+* Week 10
+  * Prototype presentation
+  * Implemented Level Timing
+  * Implemented Scoring
+* Week 11
+  * Improved quality of life
+  * Debugging
+  * Testing
+* Week 12
+  * Implemented Live Scoring
+  * Modified Scoring System
+  * Implemented publish-subscribe
+
