@@ -29,3 +29,8 @@ Throughout the different levels, the player can interact with the game world. By
 The player can talk to an NPC by pressing the interaction button.
 
 # Health
+The player has a health system where the player is provided with five hearts at the start of every level. 
+
+Lives are lost on contact with the "enemy" which is dependent on the level. Fire sprites are found in the forest, oil sprites in the ocean level, and acidic clouds in the city level.
+
+Lives can be gained on each sustainability action, such as planting trees, managing energy usage, and cleaning up trash to signify that the change has a positive on our health overall.
