@@ -38,7 +38,7 @@ Now, if a player makes a mistake in turning off the lights (turnings off the lig
 
 The only way to stop a building from being short-circuited is to turn off one of its lights. However, that would cause the player to always take damage. To provide a way for players to avoid this, rubber boots will randomly spawn around the map. When the player picks up the rubber boots, the rubber boots meter (blue bar) will fill up, shown in the bottom left corner:
 
-![](https://i.imgur.com/hvIL5Z5.mp4)
+![](http://er/)
 
 While the rubber boots meter is not empty, the player will be able to enter the proximity of short-circuited building without losing health points. Instead, the rubber boots meter will decrease instead. Once the rubber boots meter is empty, the player will lose health points again. Picking up another pair of rubber boots will refill the meter.
 
