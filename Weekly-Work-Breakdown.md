@@ -52,3 +52,30 @@
 * Week 12
    * Final Checklist 
    * Ideal Pathway
+
+
+### Dalton Lim
+* Week 7
+   * Story concept development 
+   * Design brainstorm 
+   * Github management
+* Week 8
+   * Unity research
+   * Planning Docs
+   * Controls Image
+* Week 9
+   * Buildings
+   * Asset research
+   * City Level
+   * Pause Menu
+* Week 10
+   * Prototype presentation 
+   * Reflection on RUP
+   * City Building
+* Week 11
+   * Achievements Backend
+   * Game Saves
+* Week 12
+   * Final Checklist
+   * Ideal Pathway
+   * Bug Fixing
