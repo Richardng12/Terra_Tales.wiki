@@ -1,8 +1,10 @@
+
+
 Achievements have been integrated in our system as they are there to help incentivise play through and provide the player with pride and a sense of achievement. Each achievement has three stars, the first to do with the initial unlock, the second with a minor progression and the final, an achievement which is built to target the better players who may not feel that the challenges are great enough.
 
 Multiple achievements are present in each level, related to the required actions. For example, the forest level contains an achievement relating to the objective of the said level. Achievements are unlocked when the player does one of two actions on this level, watering the tree, and the player destroys the fire sprites. The same occurs for each of the other levels, with trash clean up and oil spills for the ocean level, and energy management in the city level.
 
-Each of these level achievements are accompanied with the number of successful completions of such level. This is intended to keep track of the past completions and once all 10 are completed, the player should coherently understand our levels.
+Each of these level achievements is accompanied by the number of successful completion of such level. This is intended to keep track of the past completions and once all 10 are completed, the player should coherently understand our levels.
 
 Achievements are carefully balanced to help ensure that most are achievable within a few sessions. We feel that this is the nominal amount of gameplay the casual player will play if they are interested. Should the player wish to unlock a greater amount of achievements, more time will be required which should hopefully better convey our deep mappings.
 
