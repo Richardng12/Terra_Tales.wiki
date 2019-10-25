@@ -28,4 +28,3 @@
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown) 
   * [Weekly Team Leaders ](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Team-Leaders)
   * [Total Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Total-Contributions)
-  * [Weekly Individual Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-Breakdown)
