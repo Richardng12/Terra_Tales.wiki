@@ -1,6 +1,6 @@
-## **Serious Game Concept** 
+# **Serious Game Concept** 
 
-Climate Change
+Climate change with the aim of raising awareness
 
 ## **Choice of Game Genre**
 
