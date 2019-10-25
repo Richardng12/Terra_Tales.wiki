@@ -14,7 +14,8 @@
   * Design
      * [Spawners](https://github.com/Richardng12/Terra_Tales/wiki/Spawnable-Objects)
      * Scoring
-     * Health
+     * [Achievements](https://github.com/Richardng12/Terra_Tales/wiki/Achievements)
+
 * Unity
   * [GUI Documentation](https://github.com/Richardng12/Terra_Tales/wiki/GUI-Documentation)
      * [City Level GUI Elements](https://github.com/Richardng12/Terra_Tales/wiki/City-Level-GUI-Elements)
