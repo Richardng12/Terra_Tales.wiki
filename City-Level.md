@@ -25,8 +25,22 @@ If the light of a window is on, the player will be able to go to the switch dire
 
 <Pic>
 
-The game will randomly spawn people in each window and they will turn on the lights. There is a difference between the lights being on while no one is in the window (wasting electricity) and the lights being on while a person is occupying it (valid use of electricity). If the player turns off the lights while no one is there, the lights will turn off with no consequences. However, there will be harmful consequences if the player attempts to turn off the lights while someone is in the window (the consequence will be shown in the following section).
+The game will randomly spawn people in each window and they will turn on the lights. Each person will spend a random amount of time in the window before leaving with the lights on. There is a difference between the lights being on while no one is in the window (wasting electricity) and the lights being on while a person is occupying it (valid use of electricity). If the player turns off the lights while no one is there, the lights will turn off with no consequences. However, there will be harmful consequences if the player attempts to turn off the lights while someone is in the window (the consequence will be shown in the following section).
 
 ### Buildings
+
+The buildings simply act as a container for the windows and the switches.
+
+If all three columns' lights are on for a single building, the building will short-circuit due to an overuse of electricity. While the building is short-circuited, the player will lose a point of health if they are in the proximity of the building. The building will remain short-circuited until at least one of the columns of windows are turned off.
+
+<pic>
+
+Now, if a player makes a mistake in turning off the lights (turnings off the lights while the window is occupied), the person occupying the window will get mad and turn on all of the windows of the building regardless of whether the other windows are occupied, causing the building to short-circuit.
+
+## **Game Elements**
+
+### Enemies: Smoke Clouds
+
+Due to the heavy pollution taking over the city, the level will have multiple, harmful clouds roaming around.
 
 ### Rubber Boots
