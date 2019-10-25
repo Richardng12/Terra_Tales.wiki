@@ -14,6 +14,9 @@ To move the player use the **left and right arrow keys** and to jump use the **u
 # Player Actions
 ## Special Power (Water)
 The player has a special ability that can shoot water bubbles. The player can see their charges in the bottom right area of the screen. You can use this ability by pressing the spacebar key and a water bubble will appear and move in the direction the character is facing.
+
+<img src="https://media.giphy.com/media/W5mVlyWFaaR7EGQiq9/giphy.gif" width="400"/>
+
 ## Recharging Power
 In the forest level, the player gets dehydrated as there are many fires around. The player only has a limited amount of charges for his special power. To recharge the power there are puddles scattered around and will slowly regenerate the charges back to full if the player stands on them.
 
