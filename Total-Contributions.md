@@ -23,6 +23,7 @@
 |*Object spawner*||||||100%|
 |*Storyline Design*|10%|10%|10%|10%|10%|10%|40%|
 |*Asset Research*||10%||40%|40%|10%||
+|*Sound and Music*||||||100%||
 |*GitHub Branch Management*||20%||80%|
 |*Github Wiki*|10%|10%|||80%|
 
