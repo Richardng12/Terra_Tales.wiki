@@ -1,6 +1,6 @@
 ### **Aim**
 
-***
+__________________________________________________________________________________________________________________________
 The City Level aims to illustrate climate change issues that are common in city areas. There are various mechanics throughout the level that help to portray the theme. The main issue that this level tackles is excessive and wasteful energy usage. Players will be taught why this is an issue and what they can do as an individual to combat it.
 
 ### **Objective**
