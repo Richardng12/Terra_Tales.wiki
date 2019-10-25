@@ -1,4 +1,4 @@
-
+![](https://media.giphy.com/media/Qvjx7RSpBNINTfhs5j/giphy.gif)
 
 Achievements have been integrated in our system as they are there to help incentivise play through and provide the player with pride and a sense of achievement. Each achievement has three stars, the first to do with the initial unlock, the second with a minor progression and the final, an achievement which is built to target the better players who may not feel that the challenges are great enough.
 
