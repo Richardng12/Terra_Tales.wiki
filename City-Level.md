@@ -8,15 +8,15 @@ To reduce greenhouse gas emissions, the mayor of a city is planning to build sol
 
 The player has a single objective: to keep the game going until a countdown timer reaches 0. However, there are two ways the player can lose before that time. 
 * The player has health points which will decrease from various sources and will cause the game to be over if it depletes to 0. 
-* There is also a real-time tracker that measures the amount of energy usage at any point in time. If the bar reaches the maximum, the game will be over.
+* A real-time tracker measures the amount of energy usage at any point in time. If the bar reaches the maximum, the game will be over.
 
-# **Energy**
+# **Electricity**
 
-The only source of electricity is
+The only electricity usage that occurs in this level is lights. The number of lights on in the level is directly proportional to the amount of energy used. 
 
-### **Windows**
+### **Windows & Switches**
 
-### **Switches**
+Each window
 
 ### **Buildings**
 
