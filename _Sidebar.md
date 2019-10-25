@@ -19,7 +19,7 @@
      * [Spawners](https://github.com/Richardng12/Terra_Tales/wiki/Spawnable-Objects)
      * [Scoring](https://github.com/Richardng12/Terra_Tales/wiki/Scoring)
      * [Achievements](https://github.com/Richardng12/Terra_Tales/wiki/Achievements)
-     * [Save](https://github.com/Richardng12/Terra_Tales/wiki/Save)
+     * [Save](https://github.com/Richardng12/Terra_Tales/wiki/Saves)
 * Unity
   * [GUI Documentation](https://github.com/Richardng12/Terra_Tales/wiki/GUI-Documentation)
      * [City Level GUI Elements](https://github.com/Richardng12/Terra_Tales/wiki/City-Level-GUI-Elements)
