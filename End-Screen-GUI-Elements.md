@@ -1,3 +1,4 @@
+The end screen should convey themes of recovery, health, nature, cleanliness, etc. The reason is that our protagonist has successfully changed the past by cleaning up the environment - which in turn has saved the future.
 # Colours
 * Buttons: Default White
 * Title: Default White
