@@ -4,7 +4,7 @@
 * [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
 * Game Elements
   * Characters
-     * Player
+     * [Player](https://github.com/Richardng12/Terra_Tales/wiki/Player)
      * NPC
      * Enemies
   * Levels
