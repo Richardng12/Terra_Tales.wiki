@@ -4,7 +4,6 @@ The City Level aims to illustrate climate change issues that are common in city 
 
 # **Objective**
 
-***
 To reduce greenhouse gas emissions, the mayor of a city is planning to build solar panels so that electricity may be generated from solar energy. However, this is a time-consuming process. So, for the duration that the solar panels are being built, the electricity usage in the city must be kept to a minimum.
 
 The player has a single objective: to keep the game going until a countdown timer reaches 0. However, there are two ways the player can lose before that time. 
@@ -13,7 +12,6 @@ The player has a single objective: to keep the game going until a countdown time
 
 # **Energy**
 
-***
 The only source of electricity is
 
 ### **Windows**
