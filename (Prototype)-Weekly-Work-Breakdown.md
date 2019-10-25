@@ -35,7 +35,6 @@ Hong
 Richard
 Bryan
 
-- TO DO
 - Delegation of roles towards coding
 - We split up the roles by level. 
  - Dalton and Allen working on city level together
