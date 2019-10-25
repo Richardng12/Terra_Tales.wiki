@@ -16,3 +16,11 @@ The player has a single objective: to keep the game going until a countdown time
 
 ***
 The only source of electricity is
+
+## **Windows**
+
+## **Switches**
+
+## **Buildings**
+
+## **Rubber Boots**
