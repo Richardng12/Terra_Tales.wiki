@@ -15,7 +15,7 @@
   * Other
      * [HUD](https://github.com/Richardng12/Terra_Tales/wiki/Heads-Up-Display)
      * [Spawners](https://github.com/Richardng12/Terra_Tales/wiki/Spawnable-Objects)
-     * Scoring
+     * [Scoring](https://github.com/Richardng12/Terra_Tales/wiki/Scoring)
      * [Achievements](https://github.com/Richardng12/Terra_Tales/wiki/Achievements)
 * Unity
   * [GUI Documentation](https://github.com/Richardng12/Terra_Tales/wiki/GUI-Documentation)
