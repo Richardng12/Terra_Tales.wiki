@@ -12,7 +12,8 @@
      * [City](https://github.com/Richardng12/Terra_Tales/wiki/City-level)
      * [Forest](https://github.com/Richardng12/Terra_Tales/wiki/Forest-level)
      * [Ocean](https://github.com/Richardng12/Terra_Tales/wiki/Ocean-level)
-  * Design
+  * Other
+     * [HUD](https://github.com/Richardng12/Terra_Tales/wiki/Heads-Up-Display)
      * [Spawners](https://github.com/Richardng12/Terra_Tales/wiki/Spawnable-Objects)
      * Scoring
      * [Achievements](https://github.com/Richardng12/Terra_Tales/wiki/Achievements)
