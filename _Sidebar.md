@@ -27,5 +27,5 @@
   * [Meeting Minutes](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-Final)
   * [Weekly Work Breakdown](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Work-BreakDown) 
   * [Weekly Team Leaders ](https://github.com/Richardng12/Terra_Tales/wiki/Weekly-Team-Leaders)
-  * [Individual Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Individual-Contributions)
-  * [Prototype Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Contributions)
+  * [Total Individual Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Individual-Contributions)
+  * [Weekly Individual Contributions](https://github.com/Richardng12/Terra_Tales/wiki/Contributions)
