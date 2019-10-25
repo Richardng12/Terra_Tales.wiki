@@ -17,11 +17,11 @@
      * Health
 * Unity
   * GUI Documentation
-     * City Level
-     * Forest Level
-     * Ocean Level
-     * Main Menu
-     * End Screen
+     * City Level GUI Elements
+     * Forest Level GUI Elements
+     * Ocean Level GUI Elements
+     * Main Menu GUI Elements
+     * End Screen GUI Elements
 * Admin
   * [Git Etiquitte](https://github.com/Richardng12/Terra_Tales/wiki/Git-Etiquitte)
   * [Meeting Minutes](https://github.com/Richardng12/Terra_Tales/wiki/Meeting-Minutes-Final)
