@@ -12,11 +12,20 @@ The player has a single objective: to keep the game going until a countdown time
 
 ## **Electricity**
 
-The only electricity usage that occurs in this level is lights. The number of lights on in the level is directly proportional to the amount of energy used. 
+The only electricity usage that occurs in this level is lights. The number of lights on in the level is directly proportional to the amount of energy used. The tracker (yellow bar) can be seen here, in the bottom left corner: 
+<Pic>
 
 ### Windows & Switches
 
-Each window
+Windows will indicate whether or not lights are on. Each window will begin with its light turned off.
+
+<Pic>
+
+If the light of a window is on, the player will be able to go to the switch directly beneath the window to turn it off (interacting with the switch while its corresponding windows are off will have no effect).
+
+<Pic>
+
+
 
 ### Buildings
 
