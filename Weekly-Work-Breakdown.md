@@ -171,6 +171,7 @@
 * Week 10
    * Implemented base city mechanics (window, switch, building)
    * Implemented city spawners
+   * Created own sprites for city level and fire enemies
 * Week 11
    * Implemented advanced city mechanics (cloud enemies, rubber boots)
 * Week 12
