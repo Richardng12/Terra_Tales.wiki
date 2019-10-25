@@ -23,7 +23,7 @@
 |*Storyline Design*|10%|10%|10%|10%|10%|10%|40%|
 |*Sound and Music*|||||20%|80%||
 |*Asset Research*||10%||40%|40%|10%||
+|*Asset Creation*|10%||||||90%|
 |*Quality Assurance*|10%|10%|10%|10%|10%||50%|
 |*GitHub Branch Management*||20%||80%|
-|*Github Wiki*|10%|10%|||80%|
 
