@@ -11,3 +11,7 @@ To reduce greenhouse gas emissions, the mayor of a city is planning to build sol
 The player has a single objective: to keep the game going until a countdown timer reaches 0. However, there are two ways the player can lose before that time. 
 * The player has health points which will decrease from various sources and will cause the game to be over if it depletes to 0. 
 * There is also a real-time tracker that measures the amount of energy usage at any point in time. If the bar reaches the maximum, the game will be over.
+
+### **Energy/Buildings**
+
+***
