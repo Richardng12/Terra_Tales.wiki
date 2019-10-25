@@ -12,7 +12,7 @@ The player has a single objective: to keep the game going until a countdown time
 
 ## **Energy**
 
-The only electricity usage that occurs in this level is lights. The number of lights on in the level is directly proportional to the amount of energy used. The tracker (yellow bar) can be seen here, in the bottom left corner: 
+The only electricity usage that occurs in this level is lights. The number of lights on in the level is directly proportional to the amount of energy used. The meter (yellow bar) can be seen here, in the bottom left corner: 
 <Pic>
 
 ### Windows & Switches
@@ -29,7 +29,7 @@ The game will randomly spawn people in each window and they will turn on the lig
 
 ### Buildings
 
-The buildings simply act as a container for the windows and the switches.
+Buildings act as containers for the windows and the switches.
 
 If all three columns' lights are on for a single building, the building will short-circuit due to an overuse of electricity. While the building is short-circuited, the player will lose a point of health if they are in the proximity of the building. The building will remain short-circuited until at least one of the columns of windows are turned off.
 
@@ -41,6 +41,20 @@ Now, if a player makes a mistake in turning off the lights (turnings off the lig
 
 ### Enemies: Smoke Clouds
 
-Due to the heavy pollution taking over the city, the level will have multiple, harmful clouds roaming around.
+Due to the heavy pollution taking over the city, the level will have multiple, harmful clouds roaming around. Players will lose a point of health should they come in contact with the clouds. The clouds may be destroyed if the player shoots at them with their water projectiles. Destroying clouds will cause the player to regain a point of health. Clouds will randomly spawn again after they have been destroyed.
+
+<pic>
+
+Smoke clouds also randomly release acid rain drops. Players will lose a point of health should they come in contact with the rain drops. These rain drops may be evaded if the player hides beneath any terrains. They may also be destroyed if the player shoots at them with their water projectiles.
+
+<pic>
 
 ### Rubber Boots
+
+The only way to stop a building from being short-circuited is to turn off one of its lights. However, that would cause the player to always take damage. To provide a way for players to avoid this, rubber boots will randomly spawn around the map. When the player picks up the rubber boots, the rubber boots meter (blue bar) will fill up, shown in the bottom left corner:
+
+<pic>
+
+While the rubber boots meter is not empty, the player will be able to enter the proximity of short-circuited building without losing health points. Instead, the rubber boots meter will decrease instead. Once the rubber boots meter is empty, the player will lose health points again. Picking up another pair of rubber boots will refill the meter.
+
+<pic>
