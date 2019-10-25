@@ -1,5 +1,5 @@
 * [Home](https://github.com/Richardng12/Terra_Tales/wiki)
-* [Game Overview](https://github.com/Richardng12/Terra_Tales/Game-Overview)
+* [Game Overview](https://github.com/Richardng12/Terra_Tales/wiki/Game-Overview)
 * [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
 * [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
 * [Tools and Technologies](https://github.com/Richardng12/Terra_Tales/wiki/Tools-and-Technologies)
