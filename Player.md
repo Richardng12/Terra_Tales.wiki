@@ -17,3 +17,5 @@ In the forest level, the player gets dehydrated as there are many fires around. 
 Throughout the different levels, the player can interact with the game world. By pressing the **e key** the player can complete different tasks throughout each level.
 ## NPC Interaction
 The player can talk to an NPC by pressing the interaction button.
+
+# Health
