@@ -7,7 +7,7 @@
   * Characters
      * [Player](https://github.com/Richardng12/Terra_Tales/wiki/Player)
      * [NPC](https://github.com/Richardng12/Terra_Tales/wiki/NPC)
-     * Enemies
+     * [Enemies](https://github.com/Richardng12/Terra_Tales/wiki/Enemies)
   * Levels
      * City
      * [Forest](https://github.com/Richardng12/Terra_Tales/wiki/Forest-level)
