@@ -1,5 +1,6 @@
 * [Home](https://github.com/Richardng12/Terra_Tales/wiki)
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
+* [Final Features](https://github.com/Richardng12/Terra_Tales/wiki/Final-Features-Checklist)
 * [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
 * [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
 * [Tools and Technologies](https://github.com/Richardng12/Terra_Tales/wiki/Tools-and-Technologies)
