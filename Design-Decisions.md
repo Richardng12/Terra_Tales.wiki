@@ -11,3 +11,6 @@ Our game was made to be responsive by scaling to different screen/monitor sizes.
 The game genre we decided on was a single player story driven RPG. Regarding the serious game concept, the main concept we are trying to promote is climate change. This will be done by introducing the players to different scenarios that could lead to climate change and their consequences. A story-driven RPG is the medium through which we can educate players, as we felt the best way to leave a lasting impression is to evoke the player's emotions through sincere storytelling. The different cutscenes presented in the game help portray the difference the player can make.
 
 
+## UML Diagram
+
+<img src = "https://i.imgur.com/EIkx8AJ.png">
