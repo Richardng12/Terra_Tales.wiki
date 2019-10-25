@@ -1,5 +1,5 @@
 **This interface allows the reuse of the spawner script.**
-
+![](https://imgur.com/a/C1ZumV5)
 If an object needs to be randomly spawned it implements the **AbstractSpawnerObject** class.
 
 This class implements the get and set location methods which set the locations for the spawner script 
