@@ -1,3 +1,4 @@
+The atmosphere of the city level should initially convey ideas of contamination, industrialisation, and urbanism. With this in mind, the initial theme should contain plenty of brown/grey/green hues to signify pollution. After the player has completed the objectives, the city should be displayed in a more solid, crisp colour to signify cleanliness and health.
 # Colours
 * Level Complete Panel: #2E1717
 * Pause Panel: #E50808
