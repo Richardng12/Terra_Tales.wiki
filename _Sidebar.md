@@ -5,7 +5,7 @@
 * Game Elements
   * Characters
      * [Player](https://github.com/Richardng12/Terra_Tales/wiki/Player)
-     * NPC
+     * [NPC](https://github.com/Richardng12/Terra_Tales/wiki/NPC)
      * Enemies
   * Levels
      * City
