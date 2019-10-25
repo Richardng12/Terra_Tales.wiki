@@ -2,6 +2,7 @@
 * [Design Decisions](https://github.com/Richardng12/Terra_Tales/wiki/Design-Decisions)
 * [Reflection on RUP](https://github.com/Richardng12/Terra_Tales/wiki/Reflection-on-RUP)
 * [Ideal Pathway](https://github.com/Richardng12/Terra_Tales/wiki/Ideal-Pathway)
+* [Tools and Technologies](https://github.com/Richardng12/Terra_Tales/wiki/Tools-and-Technologies)
 * Game Elements
   * Characters
      * [Player](https://github.com/Richardng12/Terra_Tales/wiki/Player)
