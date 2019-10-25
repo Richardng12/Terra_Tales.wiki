@@ -2,6 +2,7 @@ The end screen should convey themes of recovery, health, nature, cleanliness, et
 # Screenshot
 ![Image not available](https://i.imgur.com/1vsnxt8.jpg)
 <img src="https://media.giphy.com/media/SAOgwtYQIS9lF610ga/giphy.gif" width="400"/>
+![](https://media.giphy.com/media/SAOgwtYQIS9lF610ga/giphy.gif)
 # Colours
 * Buttons: Default White
 * Title: Default White
