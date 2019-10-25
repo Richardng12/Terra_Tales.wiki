@@ -3,9 +3,7 @@ Enemies in Terra Tales share many common functionality. All enemy prefabs implem
 
 
 ## Cloud (City Level) Enemy
-
-
-<video src="https://i.imgur.com/J2g9LFx.mp4" width="320" height="200" controls preload></video>
+![](https://imgur.com/J2g9LFx)
 
 ## Fire Level Enemy
 
