@@ -20,6 +20,9 @@
 |*Cutscenes*|||||100%|||
 |*Camera Parallax*|100%|||||
 |*Scoring System*||100%|
+|*Pause Mechanics*||||100%||||
+|*Achievments*||||100%||||
+|*Game Saves*||||80%||20%||
 |*Storyline Design*|10%|10%|10%|10%|10%|10%|40%|
 |*Sound and Music*|||||20%|80%||
 |*Asset Research*||10%||40%|40%|10%||
