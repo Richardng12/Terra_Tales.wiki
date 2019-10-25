@@ -7,7 +7,7 @@
 This level has an ocean-like theme where the player is under the sea and meets an NPC that gives the player a task to complete. The objective of the ocean level is to navigate the level and put as much rubbish in the bins as the counter states in the bottom left (number depends on difficulty) while avoiding such obstacles like the oil spills and nets.
 
 Throughout the level, the user traverses the map to find the different types of rubbish and then throws the rubbish in the correct bin.
-
+https://i.imgur.com/gcitQol.mp4
 The Rubbish to Bin types are mentioned below:
 
 * **Cans/Recycling goes in the blue bin**
