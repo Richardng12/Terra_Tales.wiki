@@ -18,7 +18,7 @@
 * Week 11
    * Refinement of character implementation
    * Code refactoring
-   * Big fixing
+   * Bug fixing
 * Week 12
    * Sound and Music generation
    * File ordering
@@ -35,7 +35,6 @@
 * Week 9
    * Initial enemy movement AI
    * Initial Forest Level
-   * Forest NPC 
    * Timeline Generation
    * Design Docs
    * Asset research
@@ -46,7 +45,7 @@
 * Week 11
    * Cutscene generation
    * Code refactoring
-   * Big fixing
+   * Bug fixing
    * Skip added
    * Pause sound added
 * Week 12
@@ -79,3 +78,27 @@
    * Final Checklist
    * Ideal Pathway
    * Bug Fixing
+### Jun Han Zhu
+* Week 7
+   * Story concept development 
+   * Design brainstorm 
+   * Planning design
+* Week 8
+   * Story and game refinement 
+   * Unity research
+* Week 9
+   * Ocean level task design
+   * Ocean Map design
+   * Ocean Enemy design
+   * Asset research
+* Week 10
+   * Forest level design
+   * Fire enemy design
+   * Prototype presentation
+* Week 11
+   * City level design
+   * Tutorial design
+   * Level refinement and bug fixing
+* Week 12
+   * Parallax implementation
+   * Github Wiki
