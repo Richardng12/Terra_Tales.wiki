@@ -22,3 +22,33 @@
 * Week 12
    * Sound and Music generation
    * File ordering
+
+
+### Richard Ng
+* Week 7
+   * Story concept development 
+   * Design brainstorm 
+   * Github management
+* Week 8
+   * Unity research
+   * Planning Docs
+* Week 9
+   * Initial enemy movement AI
+   * Initial Forest Level
+   * Forest NPC 
+   * Timeline Generation
+   * Design Docs
+   * Asset research
+   * Story and game refinement 
+* Week 10
+   * Prototype presentation 
+   * Reflection on RUP
+* Week 11
+   * Cutscene generation
+   * Code refactoring
+   * Big fixing
+   * Skip added
+   * Pause sound added
+* Week 12
+   * Final Checklist 
+   * Ideal Pathway
