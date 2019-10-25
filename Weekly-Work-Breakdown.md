@@ -161,3 +161,21 @@
   * Modified Scoring System
   * Implemented publish-subscribe
 
+### Allen Wang
+* Week 7
+   * Story concept development 
+   * Design brainstorm 
+   * Planning design
+* Week 8
+* Week 9
+* Week 10
+   * Implemented base city mechanics (window, switch, building)
+   * Implemented city spawners
+* Week 11
+   * Implemented advanced city mechanics (cloud enemies, rubber boots)
+* Week 12
+   * Implemented energy usage
+   * Implemented energy and rubber boots meters
+   * Debugging and refining city level
+ 
+
