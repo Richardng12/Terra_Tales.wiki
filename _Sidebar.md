@@ -9,7 +9,7 @@
      * [NPC](https://github.com/Richardng12/Terra_Tales/wiki/NPC)
      * [Enemies](https://github.com/Richardng12/Terra_Tales/wiki/Enemies)
   * Levels
-     * City
+     * [City](https://github.com/Richardng12/Terra_Tales/wiki/City-level)
      * [Forest](https://github.com/Richardng12/Terra_Tales/wiki/Forest-level)
      * [Ocean](https://github.com/Richardng12/Terra_Tales/wiki/Ocean-level)
   * Design
